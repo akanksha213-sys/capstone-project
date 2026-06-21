@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment configurations and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Reports output directory (keep directory, ignore outputs)
+reports/*.pdf
+reports/*.docx
+
+# Temporary files
+*.tmp
+*.log
+scratch/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
