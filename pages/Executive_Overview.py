@@ -359,7 +359,7 @@ else:
             st.markdown("### 💼 Portfolio Business Impact")
             st.markdown("Quantifying overall financial outcomes, capital efficiencies, and strategic growth opportunities.")
             
-            mes_info = calculate_marketing_efficiency_score(filtered_df, rev_growth_pct)
+            mes_info = calculate_marketing_efficiency_score(filtered_df, deltas['total_revenue'])
             opps = get_prioritized_opportunities(filtered_df)
             actions = get_action_items(filtered_df)
             health_df = calculate_campaign_health_scores(filtered_df)
